@@ -9,7 +9,7 @@
 # 👩‍💻 About Me
 
 ```yaml
-Name       : Kothamasu V. N. Prasanna Bhagyasri
+Name       : Kothamasu Prasanna Bhagyasri
 Education  : B.Tech - Computer Science & Engineering (Data Science)
 College    : NRI Institute of Technology
 Location   : Andhra Pradesh, India
