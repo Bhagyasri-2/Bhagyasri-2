@@ -1,5 +1,5 @@
 
-# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Kothamasu V. N. Prasanna Bhagyasri
+# <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Kothamasu Prasanna Bhagyasri
 
 <div align="center">
 
